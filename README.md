@@ -204,5 +204,5 @@ powershell -ExecutionPolicy Bypass -File tools\verify-api.ps1
 ## 8. 许可与来源
 
 - `tools/source/fastsdcpu-main`：FastSD CPU，Copyright (c) 2023 Rupesh Sreeraman，MIT License，详见 [LICENSE](tools/source/fastsdcpu-main/LICENSE) 与 [THIRD-PARTY-LICENSES](tools/source/fastsdcpu-main/THIRD-PARTY-LICENSES)。
-- 模型权重：基于 [FLUX.3 Image Klein Base](https://huggingface.co/black-forest-labs/flux-3-image-klein-base) + [4 步蒸馏 LoRA](https://huggingface.co/Muinez/flux3-klein-distil-4step)，以 FLUX Kommunity License 发布；文本编码器为 Apache-2.0。使用前请阅读 [模型许可](models/flux3-image-klein-int4-ov/LICENSE.md)（需先下载模型，或见 Hugging Face 仓库页面）。
+- 模型权重：基于 [FLUX.3 Image Klein Base](https://huggingface.co/black-forest-labs/flux-3-image-klein-base) + [4 步蒸馏 LoRA](https://huggingface.co/Muinez/flux3-klein-distil-4step)，以 FLUX Kommunity License 发布；文本编码器为 Apache-2.0。使用前请阅读模型仓库页面的许可说明（模型下载后本地也会有 `LICENSE.md`）。
 - 模型权重不属于本仓库，不随代码分发。
